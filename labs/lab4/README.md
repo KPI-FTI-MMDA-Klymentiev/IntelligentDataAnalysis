@@ -1,4 +1,8 @@
 # Dataset
 
-Dataset should be inside "./data" like "labs\lab3\data\train" with FAKE and REAL and "labs\lab3\data\test" with FAKE and REAL
-Datasett url: <https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images>
+Dataset should be inside "./data" like:
+"labs\lab4\data\ukr-eng"
+"labs\lab4\data\good"
+Datasets urls:
+<https://www.manythings.org/anki/> Ukrainian - English
+<https://github.com/brown-uk/corpus>
