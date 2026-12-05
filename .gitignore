@@ -189,3 +189,4 @@ cython_debug/
 uv.lock
 **/ukr-eng
 **/good
+**/10-images
